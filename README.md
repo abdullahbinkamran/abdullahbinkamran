@@ -20,7 +20,7 @@ AI undergraduate at **Barani Institute of Information Technology**, focused on m
 
 ### 💼 Experience
 
-- **AI/ML Intern, Pakistan Telecommunication Authority (PTA)**, IT & Systems Department (May – July 2026): RAG-based LLM assistant, PostgreSQL high availability, database backup and replication, and Linux virtual environments.
+- **AI/ML Intern, Pakistan Telecommunication Authority (PTA)**, ICT Division (May – July 2026): RAG-based LLM assistant, PostgreSQL high availability, database backup and replication, and Linux virtual environments.
 - **Event Manager, BIIT Nexus** (October – November 2026)
 
 ### 🎓 Education
