@@ -31,7 +31,7 @@ AI undergraduate at **Barani Institute of Information Technology**, focused on m
 
 ### 🚀 Projects
 
-- **[UniBot — University Admission & Student Assistant](https://github.com/abdullahbinkamran/unibot-university-chatbot)** — Role-based chatbot web app (Guest / Student / Admin) built with FastAPI and SQL Server, using a custom NLP pipeline: intent classification, entity extraction, and TF-IDF document search, with a local Qwen model (via Ollama) to explain retrieved material.
+- **[UniBot — University Admission & Student Assistant](https://github.com/abdullahbinkamran/unibot-university-chatbot)** — Role-based chatbot web app (Guest / Student / Admin) built with FastAPI and SQL Server, using a custom NLP pipeline: intent classification, entity extraction, and TF-IDF document search, with a local Qwen model (via Ollama) to explain retrieved material. Built with [Ahmad Mustafa Kiani](https://www.linkedin.com/in/ahmad-mustafa-kiani-8428bb38a/).
 - **[Weather Image Classifier](https://github.com/abdullahbinkamran/weather-image-classifier)** — Four-class weather image classification (cloudy, rain, shine, sunrise) comparing a small CNN against a deeper VGG-style network.
 - **[Local RAG Chatbot](https://github.com/abdullahbinkamran/rag-chatbot-ollama)** — Fully local Retrieval-Augmented Generation chatbot using ChromaDB for retrieval and Llama 3 (via Ollama) guided by retrieved dialog examples.
 - **[Car Price Prediction System](https://github.com/abdullahbinkamran/Car-Price-Prediction-Model)** — Decoupled ML app: a Flask REST API for model inference, paired with an asynchronous Tkinter desktop client.
